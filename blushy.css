@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&family=Sekuya&display=swap');
+
+body{
+  background-color:violet;
+}
+.container{
+  background-image:url("blushy-bg.jpg");
+  background-size:cover;
+  height:550px;
+  margin:auto;
+  padding:9px;
+  border-radius:9px;
+  border:2px solid white;
+}
+#image1{
+  cursor:pointer;
+  border-top-left-radius:12px;
+  border-bottom-left-radius:12px;
+  box-shadow:-4px 2px 32px violet;
+  border:2px solid white;
+}
+#introduce{
+  color:white;
+}
+#my-Submit{
+  background-color:pink;
+  color:black;
+  border-radius:25px;
+  padding:5px;
+  width:120px;
+  border:2px solid white;
+  font-size:22px;
+}
+#my-Submit:hover{
+  cursor:pointer;
+  background-color:black;
+  color:pink;
+  border:2px solid yellow;
+}
+.mini-container{
+  background-color:rgb(255, 255, 255, 0.2);
+  color:white;
+  border-radius:9px;
+  box-shadow:2px 2px 7px black;
+}
+a{
+  text-decoration-line:none;
+}
+.messageContainer{
+  color:white;
+  background-color:rgb(255, 255, 255, 0.2);
+  border:2px solid pink;
+  border-radius:12px;
+  padding:26px;
+  box-shadow:2px 2px 12px black;
+}
+#message{
+  text-shadow:2px 2px 12px black;
+  font-family:'Playwrite NO';
+}
+#positiveAnswer, #negativeAnswer{
+  color:black;
+}
+#submitFeel{
+  color:black;
+}
+#feelingsSubmit{
+  background-color:pink;
+  border-radius:12px;
+  color:black;
+  border:2px solid black;
+  font-size:12px;
+  padding:12px;
+}
+#feelingsSubmit:hover{
+  background-color:black;
+  color:pink;
+  border:2px solid white;
+}
+button{
+  background-color:black;
+  color:pink;
+  border:2px solid white;
+  border-radius:12px;
+  font-size:22px;
+  cursor:pointer;
+}
+button:hover{
+  background-color:pink;
+  color:black;
+}
